@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "number": 1,
+  "label": "LAN Reconnect 01",
+  "zip": "https://github.com/elfchess-GHub/Hot2Trot/releases/download/hearth-and-hex-lanreconnect-01/Hearth-And-Hex-LanReconnect01-Windows.zip",
+  "sha256": "541abc9476301250d6b5c3dae35689fea56276f381759bd4727d7bcd6471a3b3",
+  "bytes": 351181603,
+  "launcherSha256": "b32769281ddaa6047a127e4196c1f5f20aa1f5c2acf6455060dfabfab46f8317"
+}
