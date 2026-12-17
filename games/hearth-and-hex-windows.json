@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "number": 11,
-  "label": "Player Decks and Card Choices",
-  "zip": "https://github.com/elfchess-GHub/Hot2Trot/releases/download/hearth-and-hex-update-011/Hearth-and-Hex-Update-011-Windows.zip",
-  "sha256": "67452910f002e1e090d3744558217b2304f5a5707da9cf5b801c3a5165bcd113",
-  "bytes": 351876655,
+  "number": 12,
+  "label": "Board Card Hover",
+  "zip": "https://github.com/elfchess-GHub/Hot2Trot/releases/download/hearth-and-hex-update-012/Hearth-and-Hex-Update-012-Windows.zip",
+  "sha256": "0ebea4152bb30a3776e4dbf41db7a6c6d0b273982cec5de122c2cdf6cfbffaf1",
+  "bytes": 351876647,
   "launcherSha256": "b32769281ddaa6047a127e4196c1f5f20aa1f5c2acf6455060dfabfab46f8317"
 }
