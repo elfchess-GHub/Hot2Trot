@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "number": 12,
-  "label": "Board Card Hover",
-  "zip": "https://github.com/elfchess-GHub/Hot2Trot/releases/download/hearth-and-hex-update-012/Hearth-and-Hex-Update-012-Windows.zip",
-  "sha256": "0ebea4152bb30a3776e4dbf41db7a6c6d0b273982cec5de122c2cdf6cfbffaf1",
-  "bytes": 351876647,
+  "number": 14,
+  "label": "Three-Player LAN",
+  "zip": "https://github.com/elfchess-GHub/Hot2Trot/releases/download/hearth-and-hex-update-014/Hearth-And-Hex-Update-014-Windows.zip",
+  "sha256": "a22f6296eb14319323149217cd8d97b951d14c4964d4f82e3c9fef69dd77a3b1",
+  "bytes": 373032043,
   "launcherSha256": "b32769281ddaa6047a127e4196c1f5f20aa1f5c2acf6455060dfabfab46f8317"
 }
