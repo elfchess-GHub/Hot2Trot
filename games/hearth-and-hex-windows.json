@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "number": 14,
-  "label": "Three-Player LAN",
-  "zip": "https://github.com/elfchess-GHub/Hot2Trot/releases/download/hearth-and-hex-update-014/Hearth-And-Hex-Update-014-Windows.zip",
-  "sha256": "a22f6296eb14319323149217cd8d97b951d14c4964d4f82e3c9fef69dd77a3b1",
-  "bytes": 373032043,
+  "number": 16,
+  "label": "Three-Player LAN and Reconnect",
+  "zip": "https://github.com/elfchess-GHub/Hot2Trot/releases/download/hearth-and-hex-update-016/Hearth-And-Hex-Update-016-Windows.zip",
+  "sha256": "9dd6fa7accd1a7cc5e51042047413f90b80860ee2ad7115795bccd9e707787b2",
+  "bytes": 373038127,
   "launcherSha256": "b32769281ddaa6047a127e4196c1f5f20aa1f5c2acf6455060dfabfab46f8317"
 }
