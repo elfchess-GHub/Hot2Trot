@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Character sketches | The Light of Attention</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <style>
+    .sketches { max-width: 70rem; margin: 0 auto; }
+    .sketches .back { color: var(--cream); display: inline-block; padding: .7rem 0; }
+    .sketch-header { margin: .5rem 0 1.5rem; padding: clamp(1.15rem,4vw,2.7rem); background: var(--ink); border-radius: 1rem; }
+    .sketch-kicker { color: var(--gold); font-weight: 700; letter-spacing: .09em; text-transform: uppercase; }
+    .sketch-header h1 { margin: .5rem 0; font-size: clamp(2rem,6vw,4.5rem); line-height: 1.04; }
+    .sketch-header p { margin: 0; line-height: 1.55; }
+    .sketch-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
+    .sketch-card { min-width: 0; margin: 0; color: var(--cream); background: linear-gradient(145deg,#172333,#0a0c14 66%); border: 2px solid #505060; border-radius: 1rem; overflow: hidden; }
+    .sketch-card img { display:block; width:100%; height:auto; }
+    .sketch-card figcaption { padding: 0 1rem 1rem; }
+    .sketch-card h2 { margin:.25rem 0; }
+    .sketch-card a { color: #b8ecff; display:inline-block; padding: .65rem 0; }
+    .sketch-card a:focus-visible, .back:focus-visible { outline:2px solid #f7d66f; outline-offset:3px; }
+    .sketch-note { color:var(--cream); line-height:1.55; }
+    @media (max-width: 700px) { .sketch-grid { grid-template-columns: minmax(0,1fr); } }
+  </style>
+</head>
+<body>
+  <main class="page sketches">
+    <a class="back" href="index.html">← The Light of Attention</a>
+    <header class="sketch-header">
+      <p class="sketch-kicker">Behind the scenes</p>
+      <h1>Jay &amp; Little Robot</h1>
+      <p>Six expressions for each of our two voices.</p>
+    </header>
+    <div class="sketch-grid">
+      <figure class="sketch-card">
+        <img src="assets/jay-expressions.png" width="1086" height="724" alt="Illustrated Jay with black glasses and gray at his temples, in six expressions." />
+        <figcaption>
+          <h2>Jay</h2>
+          <a href="assets/jay-expressions.png">Open Jay’s full-size expression sheet</a>
+        </figcaption>
+      </figure>
+      <figure class="sketch-card">
+        <img src="assets/little-robot-expressions.png" width="1086" height="724" alt="Little Robot, a hand-drawn CRT monitor with blue eyes, in six expressions." />
+        <figcaption>
+          <h2>Little Robot</h2>
+          <a href="assets/little-robot-expressions.png">Open Little Robot’s full-size expression sheet</a>
+        </figcaption>
+      </figure>
+    </div>
+    <p class="sketch-note">Top row: neutral, happy, sad. Bottom row: surprised, talking, glance toward the graph.</p>
+  </main>
+</body>
+</html>
