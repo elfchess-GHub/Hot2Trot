@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "number": 16,
-  "label": "Three-Player LAN and Reconnect",
-  "zip": "https://github.com/elfchess-GHub/Hot2Trot/releases/download/hearth-and-hex-update-016/Hearth-And-Hex-Update-016-Windows.zip",
-  "sha256": "9dd6fa7accd1a7cc5e51042047413f90b80860ee2ad7115795bccd9e707787b2",
-  "bytes": 373038127,
-  "launcherSha256": "b32769281ddaa6047a127e4196c1f5f20aa1f5c2acf6455060dfabfab46f8317"
+  "number": 17,
+  "label": "Updater Bridge - WorldGrade",
+  "zip": "https://github.com/elfchess-GHub/Hot2Trot/releases/download/hearth-and-hex-update-017/Hearth-And-Hex-Update-017-Windows.zip",
+  "sha256": "de6d57d7b65504fa55be3a7ad4cd5153d5625bd9cdb758cec8e90b8aed475991",
+  "bytes": 376543201,
+  "launcherSha256": "4803c16492744c06d6b3a17c33435d67102c6a9ac648fb4b5707f7f0aa2c4758"
 }
