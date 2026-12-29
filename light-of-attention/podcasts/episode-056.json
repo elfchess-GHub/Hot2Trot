@@ -1,0 +1,30 @@
+{
+  "episode": 56,
+  "title": "Before We Bomb",
+  "published_date": "2026-12-29",
+  "recorded_date": "2026-12-28",
+  "summary": "Jay and AI-GPT examine the December 28 U.S. strike on Cuba, the evidence for an immediate threat, congressional authority, Cuban public opinion, and the ethical questions raised by AI in warfare.",
+  "duration_seconds": 1920.36,
+  "duration_display": "32:00.4",
+  "audio_file": "episode-056.mp3",
+  "audio_bytes": 15287544,
+  "audio_sha256": "4b075b12f01e0c907fb4b94db5b8a9269fae9773eae004b138712b1bff7f2bc7",
+  "transcript_file": "episode-056.txt",
+  "transcript_sha256": "08fa5292f4c84050bf12adc9ad5d6703a746e093928064df817ac0fb8c0a2c21",
+  "transcript_revision": 3,
+  "revision_note": "Exact approved V3 recording and matching transcript. Adapted from the actual workshop; not a verbatim audio recording. Dated updates separate from transcript.",
+  "source_bibliography": "episode-056-sources.txt",
+  "page": "episode-056.html",
+  "speakers": {
+    "JAY": {
+      "voice": "am_eric",
+      "effect": "Natural",
+      "speed": 0.92
+    },
+    "AI-GPT": {
+      "voice": "af_bella",
+      "effect": "Harmony",
+      "speed": 0.96
+    }
+  }
+}

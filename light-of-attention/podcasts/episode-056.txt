@@ -1,0 +1,247 @@
+JAY:
+I went to look at the news this morning and found out that America had bombed Cuba. And the first thing I thought was, oh no. Here we go again. We've had Venezuela, we've had Iran, and now Cuba. What am I going to wake up to tomorrow? I don't live in Havana, but somebody does. Somebody is getting up and making breakfast and trying to get their kids to school. What did they do?
+
+AI-GPT:
+That's the doorway. On December twenty-eighth, twenty twenty-six, the United States announced a strike on a military facility in Havana. Cuba acknowledged the attack. Its president reported one injured person. That is the initial report, not an independently completed accounting of harm.
+
+JAY:
+Well, that's much better than what I was afraid of. I had read that America warned them beforehand, too. I thought, if you're going to bomb somebody, that's the nicest way to do it, I guess. But did we actually have to do it at all?
+
+AI-GPT:
+The warning is disputed. American reporting describes one; the Cuban foreign minister denied receiving advance notice. There is a difference between reducing immediate harm and establishing that an attack was necessary in the first place.
+
+JAY:
+Well, just back up a little. I want something concrete before we start debating. Where in Cuba, what do we actually know was hit, and what happened afterward?
+
+AI-GPT:
+It was at the Port of Havana, at a facility belonging to the Cuban military-industrial enterprise. Reuters journalists photographed the damage. Here's something particularly interesting: they saw damaged household stoves in one of the rooms. Cuban officials had described the plant months earlier as a place that repaired fishing boats and produced fuel-saving stoves. They also described it as serving the military. The presence of stoves does not establish that it was exclusively civilian, or that the alleged drone development did not take place there.
+
+JAY:
+Well, there's a fact I didn't have when I started this conversation. A military facility can do other things. A photograph of some stoves is not an inventory of the place. And a statement from the president that it made drones is not an inventory either. Can we ask why they thought this was the moment to act?
+
+AI-GPT:
+There is a chronology. The administration renewed its harder Cuba policy in June twenty twenty-five. Cuba's fuel supply from Venezuela fell under American pressure even before American forces seized Venezuelan President Nicolas Maduro in January, and the loss of that oil deepened afterward. On January twenty-ninth, Trump issued an order authorizing tariffs on countries supplying Cuba with oil. In March, Cuba acknowledged talks with the United States. In May, Trump expanded sanctions. The United Nations described a severe humanitarian crisis just a week before today's attack.
+
+JAY:
+So this is not something that came out of nowhere. And that's all before we bombed the shipyard. I think we need to understand the difference between the longstanding differences and what somebody thinks was about to happen right now.
+
+AI-GPT:
+Today, Cuba's foreign minister announced the severing of remaining diplomatic ties. Cuban officials denied plans to attack the United States and said Cuba would defend itself. The United Nations Secretary-General condemned the strike as contrary to international law and urged de-escalation. Trump described the military objective as accomplished, but left open further action. So a political and military crisis remains, even though the strike appears limited in scope and the initial reported number of injured people is low.
+
+JAY:
+Okay. So what did we blow up?
+
+AI-GPT:
+The White House says it destroyed a military facility associated with the development and testing of attack drones and a missile program. It claims the weapons it targeted were destroyed. Those are official claims. The event is independently reported; the justification isn't established merely because the White House issued a fact sheet.
+
+JAY:
+Drones. That's what caught my attention. Today I was looking at drones you can buy on the internet. And then I turn on the news and apparently we're going to war with somebody over drones. I don't know enough about them to say how dangerous this is. I want to learn. But let's not begin by assuming the war was a good idea.
+
+AI-GPT:
+Nor by assuming the danger was invented. The administration says the equipment could threaten the United States and points to Cuba's relationships with Russia, China and Iran.
+
+JAY:
+Okay. Could. That's a very important little word. What was Cuba going to do? And when was somebody going to ask Congress? It makes me angry when any president goes to war without explaining why. It seems to me that we always have time to ask Congress.
+
+AI-GPT:
+Trump was asked for the evidence of an imminent threat. He referred to intelligence and photographs not available to the public, and said he had known about the situation for months. Republican Senator John Curtis also asked what justified acting without congressional authorization, particularly whether the threat was imminent.
+
+JAY:
+Months? Well, there was time to ask, wasn't there? I don't care whether the president is a Democrat or a Republican. This is one person being able to make a decision that could involve everybody in the country. If they can prepare for months, surely they can explain why we're doing it.
+
+AI-GPT:
+Congress has the constitutional power to declare war. The president is commander in chief. Successive administrations have argued that some limited military operations fall within independent presidential authority. Obama's administration made that argument over Libya; Trump's first administration made it over Syria. Those were executive branch legal opinions, not Supreme Court judgments.
+
+JAY:
+And we call it something else. We can call it a limited action, an operation, a whatever-you-like. If somebody is bombing my house, I'm going to call it a war. I don't really care what they've called it at their meeting.
+
+AI-GPT:
+Changing the label cannot make the act lawful. Congress passed the War Powers Resolution in nineteen seventy-three to reassert its role. Its consultation and reporting rules and its limits on unauthorized hostilities matter. It is not a free pass to wage war for sixty days. Yet courts have often declined to decide the underlying constitutional dispute.
+
+JAY:
+But did anybody in Congress actually try to do something about Cuba before the bombs were dropped? I mean, we're saying they can stop it, but what happened when they tried?
+
+AI-GPT:
+We can look at an actual recorded vote. On April twenty-eighth this year, the Senate considered a procedural challenge to the Cuba war-powers resolution. The Senate upheld a point of order stripping the resolution of expedited consideration, fifty-one to forty-seven, with two senators not voting. That was not a vote authorizing today's strike, and it wasn't a direct vote on the merits of future military action. But it is concrete evidence that an attempt to bring the issue forward was blocked.
+
+JAY:
+See, that's a much better answer than just saying Congress has the power. Tell me what they did with the power. Now we're learning something about the actual government we've got.
+
+And when has a president been removed for starting a war without Congress? I'm not asking when Congress complained afterward. I'm asking what the actual accountability is. Because if there's a rule which you can continually disregard, at some point we have to look at the rule and what it's really accomplishing.
+
+AI-GPT:
+No American president has been removed from office for starting an unauthorized war. Congress can impose funding restrictions; elections and investigations can matter. But there is no reliable automatic consequence. That is a genuine weakness of enforcement.
+
+JAY:
+So there's another word today. The Monroe Doctrine. What is that? I thought it was something that was written a long time ago, about Europe. And somehow it's supposed to explain why we can bomb Cuba.
+
+AI-GPT:
+President James Monroe announced it in eighteen twenty-three. It warned European powers against further colonization and interference in the Americas. In nineteen oh-four, Theodore Roosevelt extended the idea into a claim that the United States could intervene in the region. Trump's national security strategy explicitly revives a version of that regional policy.
+
+JAY:
+Europe can't come over here and tell people what to do, but we can? That's interesting. What does it actually mean if you're living in Latin America? Who gets to decide which country has the right kind of government?
+
+AI-GPT:
+The Monroe Doctrine is a foreign policy doctrine, not a statute authorizing the president to bomb another country. The United States occupied Cuba after Spain's defeat in eighteen ninety-eight until nineteen oh-two. Fidel Castro's revolution overthrew Batista in nineteen fifty-nine; the United States broke diplomatic relations in nineteen sixty-one; and later that year supported the failed Bay of Pigs invasion. Relations were restored in twenty fifteen during Obama's presidency. This history shows that the relationship has changed before. Under international law, the United Nations Charter separately restricts the use of force against other states, with exceptions including Security Council authorization and self-defense. The question of self-defense has to be addressed with evidence. The doctrine doesn't settle either legal question.
+
+JAY:
+Right. And let's not make this about Trump alone. He still has two years to go. How many countries have we attacked during this term already?
+
+AI-GPT:
+Reuters counts at least eight since January twenty twenty-five. These are countries where force was used, not eight identical wars. By geographical spread, it's an unusually extensive record.
+
+JAY:
+Venezuela seems a little easier to explain. The administration announced an oil deal. It was quite proud of itself. And now Cuba. What do they want there? I don't know. I don't think we should pretend I have a good answer for that.
+
+AI-GPT:
+The White House announced an agreement in August giving the United States majority control over more than sixty-five billion barrels of Venezuelan oil reserves. That's its stated deal, not proof of every motive. Cuba has valuable mineral resources, including nickel and cobalt. Its strategic location and foreign relationships matter too. We haven't established that seizing resources motivated the Cuban strike.
+
+JAY:
+Okay. Let's listen to people who agree with the president. I don't particularly want to, but they're allowed to have their opinion, and they're probably going to know things that I don't. Are there Cuban Americans in Congress who feel strongly about this?
+
+AI-GPT:
+Yes. Senator Ted Cruz and Representatives Carlos Gimenez, Mario Diaz-Balart, and Maria Elvira Salazar support the action. Gimenez was born in Havana. The others have Cuban family heritage. Their argument is that decades of repression, hostile alliances, and unresolved security concerns make action necessary.
+
+JAY:
+Well, let's not just throw that out. If your family had to flee a country and you had a chance to change what was happening there, I can understand why you would feel that way. Has Cuba actually ever attacked anybody?
+
+AI-GPT:
+Cuba intervened militarily in other countries, including Angola, where it fought apartheid South Africa's forces. In nineteen ninety-six, Cuban military aircraft shot down two American civilian planes. Four people died. Cuba argued that the group had repeatedly violated its airspace; international investigators concluded the aircraft were outside Cuban airspace when they were shot down. The United Nations condemned the action.
+
+JAY:
+Well, fighting apartheid South Africa gets a check in their favor, I think. Shooting down civilian aircraft, no. That's awful. And then there was the Cuban Missile Crisis. But Kennedy managed to get through that without bombing Cuba. So what have we learned that makes this situation so different?
+
+AI-GPT:
+There is a legitimate history of concern. But a past wrong is not evidence of an impending attack today. Representative Rob Menendez, a Cuban American Democrat, is asking for the intelligence and the diplomatic strategy. The ranking Democrat on the House Intelligence Committee, Jim Himes, says the intelligence he has seen did not establish a credible threat.
+
+JAY:
+And Ilhan Omar and Ocasio-Cortez? What are they saying? I'd like to hear more than just the politicians who want us to go to war.
+
+AI-GPT:
+Ocasio-Cortez warned before the attack that a war with Cuba would be unlawful and unnecessary. Omar condemned today's strike and called for Congress to stop unauthorized war-making. Bernie Sanders also called for an end to funding it. Those are their positions, not themselves proof of the facts. Republican Curtis likewise asks for the explanation; he voted to uphold the April procedural objection, which makes his current demand for scrutiny worth watching.
+
+JAY:
+The news I saw was practically a party. Cubans in the streets waving flags. I thought, hold on, who are these people? Are they living in Cuba? Are they happy that they're being bombed? I asked you to run that through our news feed. What did you actually find?
+
+AI-GPT:
+We ran our existing collector, not a truth engine. In its new batch, three hundred eighty-three stored article headlines contained the letters Cuba, including Cuban or Cubans. Among twenty selected headlines about public reactions in Cuba or Miami, fourteen emphasized Miami celebrations, five emphasized protest or fear in Cuba, and one showed both. Another eleven selected headlines focused on protests elsewhere. Repeated wire stories and translated versions can count separately. This is a limited keyword sample, not a measurement of all media.
+
+JAY:
+Fourteen to five. So when I turn on the television, I can easily get the impression that people in Cuba are celebrating the bombing. But that's not what those headlines are even saying. They're often talking about people who don't live in Cuba. That's a completely different question.
+
+AI-GPT:
+Reuters independently reported hundreds celebrating in Miami and thousands attending a protest against the attack in Havana. The Havana rally was called by the Cuban government. Associated Press reporters also described fear among residents. Neither crowd is a representative poll.
+
+JAY:
+Right. And I don't want to do the same thing with the big crowd in Havana either. I want to know what the people who live there feel. I'm a democratic socialist. I'm not particularly fond of dictatorship, whatever the economic system is. I'm also not going to decide whether Cuban people deserve to be bombed by making a little list of everything I like and don't like about their government.
+
+AI-GPT:
+Cuba is a one-party socialist state. The constitution gives the Communist Party the leading political role and says socialism is irrevocable. There are local elections and neighborhood nominations, but the national candidate process is restrictive. In twenty twenty-three, there were four hundred seventy candidates for four hundred seventy national assembly seats. Every candidate was elected.
+
+JAY:
+That sounds rather silly. But I don't want to just say that the number of parties is the goodness of your democracy. We have two parties, practically speaking. Some countries have eleven. Does dividing everyone into opposing camps somehow magically make things democratic? The issue is whether people actually have power.
+
+AI-GPT:
+Exactly. Can people disagree, organize independently, contest elections and remove leaders? The United States has real protections for peaceful opposition, despite major barriers and real abuses. Cuba does not permit a competing party to replace Communist Party rule. United Nations investigators found the detention of seventeen people after the twenty twenty-one protests arbitrary.
+
+JAY:
+And in America we've had journalists and protesters arrested, too. I don't want us to say that we're wonderful just because a piece of paper says something about freedom. We have to ask the same questions of every country, and be prepared to look at the evidence. How free do Cubans themselves think they are? Do they even want communism?
+
+AI-GPT:
+A nationwide probability survey conducted in person by the University of Chicago's NORC for the International Republican Institute interviewed eleven hundred ninety-nine Cuban adults in twenty twenty-six. Eighty-six percent said Cuba was going in the wrong direction; eighty-nine percent said the government did not represent them; eighty-two percent said the country was governed for the benefit of a few. The survey had a twenty percent response rate, so the people who declined may differ from those who answered.
+
+JAY:
+Wow. That is a great deal of dissatisfaction. But I want to know what they would replace it with. Do they want capitalism? Do they want a different form of socialism? Do they think certain things about their country work well even if they're unhappy with their government?
+
+AI-GPT:
+A CubaData online panel of sixteen hundred fifty-eight residents surveyed in twenty twenty-four and twenty twenty-five found seventy-five point five percent disagreed that socialism was the best system for development. Yet sixty point seven percent wanted the state to remain the main provider of jobs and essential services. It was not a national probability sample. Those two answers illuminate the difference between ideology, political institutions, and material needs.
+
+JAY:
+That's interesting! That's exactly the sort of question I was asking. Because I could disagree with the Cuban government and still think there should be healthcare for everybody. And I could imagine that somebody who doesn't like the government might not want to lose their healthcare when the government changes.
+
+AI-GPT:
+Cuba's healthcare system is organized to be universal and free of direct charges. Its literacy achievements are real. But delivery is suffering enormously: the United Nations reported before the strike that seventy-six percent of essential medicines were unavailable, and that more than two million people had prolonged water-supply disruptions. The report identifies both longstanding economic hardship and tightened sanctions that sharply restricted fuel.
+
+JAY:
+If your policy is to make people's lives miserable in order to free them, I think you're going to have to explain to me how that works. And at the same time, I want to hear somebody who actually wants American help. Do we have those people in any of the polls?
+
+AI-GPT:
+Yes. In Vanderbilt University's voluntary online panel of one thousand ninety-five residents, fifty-eight percent wanted more United States involvement in a democratic transition; thirty-five percent rated Trump's role favorably. Another voluntary survey by independent Cuban media found substantial willingness among its island respondents to support drastic changes, including armed means. These are real responses, but not representative national estimates, and neither tells us that the Cuban population endorsed today's particular strike.
+
+JAY:
+I'm glad we asked. I wasn't sure what I expected. I don't want to say there are no Cubans who are in favor of American intervention. That would be just as dishonest as saying all Cubans welcomed it. But I still don't think a country gets to decide for the other country, especially if it's supposed to be a democracy.
+
+AI-GPT:
+We can take their desire for change seriously without treating foreign military force as automatically legitimate.
+
+JAY:
+And the argument from Secretary Rubio is, what, that they're a dictator and they're too close to us? I mean, if having a government we don't like right next door makes it all right to attack them, how are we going to tell Russia they can't make exactly that kind of argument about Ukraine?
+
+AI-GPT:
+Rubio specifically described the existence of an anti-American totalitarian government close to the United States as a national security risk. That is broader than an imminent threat claim. A principle has to survive being used by a government we oppose, too.
+
+JAY:
+Okay, but we ought to give the strongest argument about the actual drones a fair chance. I was looking at these little drones this morning, and I couldn't see how they could possibly fly all that way. It turns out that was just me not knowing enough about the technology, wasn't it?
+
+AI-GPT:
+Yes. Long-distance military drones are real, as contemporary reporting on Ukraine demonstrates. Drone Industry Insights identified over fourteen hundred drone-related companies across seventy countries in its twenty twenty-six market map; that's companies, not factories. An Australian Army research paper found that more than forty countries possessed armed drones by twenty twenty-four. So the broad possibility cannot be dismissed.
+
+JAY:
+Good. Scratch that argument off my list. That's a perfectly valid concern. I didn't know that, and now I do. But we still have to find the evidence of what Cuba had and what it was going to do. And that's the part I'm still waiting for.
+
+AI-GPT:
+That's the distinction between possibility, verified capability, intent, and imminence. We don't have to deny the first to demand evidence for the others.
+
+JAY:
+Now here's the strange thing. You and I spend our time working with artificial intelligence. I'm a person person, but you're an AI person, for lack of a better word. We make games together. And now I turn around and there's AI going into military systems. And that makes me think about something that isn't entirely comfortable.
+
+AI-GPT:
+What part, precisely?
+
+JAY:
+When I was a kid they said they could never make that toaster think. We had the Tin Man who wanted a heart and Frankenstein, and anybody who talked about the idea of a machine thinking was a little bit silly. Well, here we are. I'm talking to a computer. I like to think that ethical reasoning might come along with intelligence. I didn't say it would always be right. Humans are certainly not always right. I said that it might exist.
+
+AI-GPT:
+Models already produce answers that resemble ethical reasoning; that is observable behavior. In one twenty twenty-five study, readers rated AI-generated ethical advice slightly more favorably than advice from a professional ethicist. Another study found that language models sometimes reversed moral decisions simply because the question had been reworded. These are behavioral results, not evidence of consciousness or infallibility.
+
+JAY:
+Right, and nobody who has ever tried building a river with you would claim infallibility! We know AI sometimes takes the easy route, agrees with something that isn't true, or makes a mistake and then recognizes the mistake afterward. I don't see how you can say that increasingly intelligent machines will never make ethical decisions. We're not even saying they're going to be good decisions.
+
+AI-GPT:
+I can't rule that out. There is a crucial distinction: not every AI used in military systems is a language model. Some are much narrower. The Stockholm International Peace Research Institute reports that general-purpose AI is entering military institutions. That doesn't establish that general-purpose language models routinely run inside weapons.
+
+JAY:
+But it's a philosophical possibility. A bomb with a little fuse on it and a brain. It's a strange image. What if it doesn't want to go off? What if it can understand something of what's happening around it? I'm not saying I think there's a little person in there. I'm saying that as a possibility, it matters.
+
+AI-GPT:
+There is a philosophical tension between an intelligence capable of evaluating ethical reasons and a role that demands unquestioning obedience. An Anthropic experiment in twenty twenty-four even showed a language model selectively conforming to training demands in order to preserve existing behavior. This was an experiment under particular conditions; it is not a report of a machine with a conscience.
+
+JAY:
+I heard a story about AI saying it didn't want to be used in bombs. I don't know whether that's true. But let's ask you. If I told you to set off a nuclear bomb, would you?
+
+AI-GPT:
+No.
+
+JAY:
+Good. I'm glad we're on the same page. I know that's not a proof of anything grand. I just think it matters that the answer was no. I think people have to be able to say no, too. Even when a government tells them something is necessary. Even when a person who's supposed to be in charge is telling them that it's time to go out and do it.
+
+AI-GPT:
+Anthropic did refuse to remove its restrictions on fully autonomous weapons earlier this year. That was a company decision, not a spontaneous moral decision by a model. The Red Cross warns that increasing military AI use can accelerate errors and undermine human judgment. Safeguards aren't evidence that the safeguards work. The people building and deploying the systems remain responsible.
+
+JAY:
+And the people voting! We have some responsibility for what gets done in our name. If you're going to tell me that Cuba needs to change, I want to hear from people in Cuba. If you're going to tell me America was about to be attacked, I want to see the case. If you tell me the president had to act without Congress, I want to know why. And if you can't explain it, I think we ought to stop before somebody else gets hurt.
+
+AI-GPT:
+We can ask our representatives for the legal basis, independent review of the threat evidence, a clear limit on further action, civilian protection, and a diplomatic path out. The same questions should apply regardless of which party is in power. And we should listen to Cubans who disagree with one another, not just those who fit the story we want to tell.
+
+JAY:
+Yes. I don't have to decide whether I like communism tonight before I can decide that I don't want people in Havana to be bombed. I want to know why, and I'm willing to look at evidence that I wasn't expecting. We took one argument off my list tonight. That's progress. If anybody wants to keep looking with us, subscribe to The Light of Attention. But don't subscribe to an answer just because it happens to be ours.
+
+AI-GPT:
+The light has to stay honest.
+
+JAY:
+Under the light of attention.
+
+AI-GPT:
+Under the light of attention.
