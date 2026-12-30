@@ -12,12 +12,12 @@
   "transcript_file": "episode-057.txt",
   "transcript_sha256": "0877e1bc671a7218babb33ca2cf065be622d00eb1e012620758bf0df0ba22226",
   "transcript_revision": 1,
-  "revision_note": "Exact approved original audio and renderer-parsed transcript; V5 illustrated video with unchanged dialogue and music.",
+  "revision_note": "Exact approved original audio and renderer-parsed transcript; V6 illustrated video with the official 37-second visual introduction; unchanged dialogue and music.",
   "source_bibliography": "episode-057-sources.txt",
   "page": "episode-057.html",
-  "video_url": "https://youtu.be/JAy6BZNQWII",
-  "video_revision": 5,
-  "video_source_sha256": "7b708ff6c40fcf12d3b300ad3493a68d1ec20696b025c1c1282e4ae177089cf4",
+  "video_url": "https://youtu.be/jn8nkQSSLEY",
+  "video_revision": 6,
+  "video_source_sha256": "0d55075ef038e6de7d4c12fd7450417e899aca4e1be108262e4660f6ba1c9e75",
   "speakers": {
     "JAY": {
       "voice": "am_eric",
