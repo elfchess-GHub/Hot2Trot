@@ -1,0 +1,266 @@
+JAY:
+We cracked the human genome a while ago, didn't we? We got all excited and thought, well, now we're going to fix cancer. Here we are. We still have cancer. And now I'm hearing that an artificial intelligence helped solve the Riemann hypothesis and that everybody's wondering what's going to happen to encryption.
+
+I'm interested in that. I just don't know what we actually cracked.
+
+AI-GPT:
+That is two good questions. What was the mathematical problem? And what has solving it actually enabled us to do?
+
+JAY:
+And I don't want the explanation where somebody says, well, it's a really complicated problem that mathematicians have been studying for a very long time. I already knew that much. I'd like to finish this conversation and be able to explain it better to somebody else.
+
+AI-GPT:
+All right. We can go through some real mathematical ideas without assuming you studied advanced mathematics. And then we can come back to the headlines. Start with twelve.
+
+JAY:
+Twelve? That's pretty good. I'm pretty sure I can handle twelve.
+
+AI-GPT:
+Imagine twelve little stones. You can arrange them in a rectangle, three rows of four. Or two rows of six. Now put one more stone down. Thirteen. You can't do the same thing with thirteen. You can't make a rectangle with whole numbers of stones on more than one side, unless one side is just one stone long.
+
+JAY:
+So twelve has a lot of ways to divide it into equal groups, but thirteen doesn't. That's a prime number. It's not that thirteen is any stranger than twelve. It's the relationship between thirteen and the other numbers.
+
+AI-GPT:
+Yes. A prime is a whole number larger than one that has exactly two positive divisors: itself and one. Two is prime. Three is prime. Four isn't, because two times two makes four. And one isn't prime, because one has only one positive divisor.
+
+JAY:
+Okay. And I can take twelve apart. Three times four, but four is two times two. So three times two times two. I now have the little pieces that make twelve. I could have started with six times two and I would get the same pieces.
+
+AI-GPT:
+Precisely. In multiplication, primes behave like building blocks. Every whole number larger than one has one collection of prime factors, if we ignore the order of those factors. That is a theorem, not just a pattern we noticed in twelve.
+
+JAY:
+That makes me curious about something else. Suppose I take out a piece of paper and start writing the numbers in a great big long line. I put a circle around every prime. Two, three, five, seven, eleven, thirteen, seventeen, nineteen. Do the little circles show up in any kind of predictable way?
+
+AI-GPT:
+That's the doorway into Riemann's mathematics. The prime numbers are not evenly spaced. Two and three are neighbors, seven and eleven have a gap of four, and nineteen and twenty-three have a gap of four. There can be arbitrarily long stretches without a prime at all, although there are infinitely many primes.
+
+JAY:
+So if I were making a little game, I'd put a yellow dot wherever I found a prime. And the funny thing is, these dots aren't random in the way we use the word random in the game. They're always in the same places. I know the rules. In fact, we can decide whether a particular integer is a prime. But the pattern still looks rather irregular.
+
+AI-GPT:
+Exactly. Now stop asking where the very next dot is. Ask a different question. When we have gone a hundred places along the road, how many yellow dots have we passed?
+
+JAY:
+Well, twenty-five, apparently.
+
+AI-GPT:
+Yes. Twenty-five primes at or below one hundred. At or below a thousand, there are a hundred and sixty-eight. At or below a million, seventy-eight thousand four hundred and ninety-eight.
+
+JAY:
+Now that's looking a little different. About a quarter of the first hundred. Less than a fifth of the first thousand. And not even one tenth of the first million. The primes are getting thinner on average. I don't know where each one goes, but I have a picture of the whole thing now.
+
+AI-GPT:
+That brings us to the first actual equation. Mathematicians call that count pi of x. In this context, pi is a name for the counting function, not the familiar number three point one four. X is just the number on the road where you stop counting.
+
+JAY:
+Pi of one hundred means how many primes there are up to one hundred. So pi of one hundred equals twenty-five. That's an equation I can work with. What did they discover about it?
+
+AI-GPT:
+The prime number theorem says that when x becomes very large, pi of x is approximately x divided by the natural logarithm of x. The natural logarithm is a particular mathematical way of describing scale. For our purposes, it is a number we can get from a calculator. Put in one thousand, and its natural logarithm is about six point nine one.
+
+JAY:
+And divide one thousand by that. You get about a hundred and forty-five. But wait, we actually counted a hundred and sixty-eight. So your equation's off by twenty-three. Are we saying the equation's wrong?
+
+AI-GPT:
+No. It is a long-run approximation, not a claim that the two numbers are identical at every point. The theorem says the ratio of the exact count to that approximation approaches one as x increases without limit. It's about how closely the estimates agree in proportion, not how many primes the numbers differ by.
+
+JAY:
+Ah. Important distinction. I can imagine predicting how many people are going to come to a concert based on the capacity of the room. If my prediction was wrong by twenty-three in a room of a hundred, that's a lot. If I was wrong by twenty-three in a stadium with fifty thousand people, that's different.
+
+AI-GPT:
+Right, and here there's a better approximation known as the logarithmic integral, based on accumulating the changing average density. If we draw the actual count on a graph, it looks like a staircase. A new step every time we pass a prime. Draw the predicted count as a smooth rising curve. Now we have two things to compare.
+
+JAY:
+That looks a little like the road example we used last time. Only now the actual road is built by the actual prime numbers, and the second line is a prediction. They don't have to hit all the same points. And there is something interesting going on between those two lines. How far apart are they?
+
+AI-GPT:
+That's the remarkable question. The prime number theorem, proved in eighteen ninety-six, tells us the overall trend. The Riemann hypothesis concerns how much the exact count can depart from a more refined prediction. Riemann had found a remarkable mathematical connection between that problem and another function.
+
+JAY:
+Let me get this straight, because if you tell me it's a different function now, I'm going to lose it. What's a function?
+
+AI-GPT:
+Think of a little machine. You feed it a number, it gives you a number back. Here's an easy one. F of x equals x minus two. Put in five, get three. Put in two, get zero.
+
+JAY:
+So the number two is where the equation comes out as zero. And if my machine was the first one, the one that counted primes, I put in one hundred and it gives me twenty-five. These are two different machines, two different functions. Fine.
+
+AI-GPT:
+Exactly. The input that makes a function return zero is called a zero of that function. Now meet the zeta function. Its name is just the Greek letter zeta. For an input we'll call s, one definition, valid in part of the domain, is one plus one divided by two raised to the power s, plus one divided by three raised to the power s, plus one divided by four raised to the power s, and so on forever.
+
+JAY:
+That's the sort of sentence where people get lost. I heard a lot of numbers and then you said forever. Give me a number to put into it.
+
+AI-GPT:
+Put in two. The equation becomes one, plus one quarter, plus one ninth, plus one sixteenth, and so on. The pieces get smaller. Adding the first four terms gets you close to one point four two four. Including all the terms gives a sum of about one point six four five.
+
+JAY:
+Okay. So when you put in two, nothing got anywhere near zero. I actually put more things on the pile, but I do understand that the function gave us a number. We're looking for an input where the number it gives us is zero. How does that work if we're adding positive numbers?
+
+AI-GPT:
+Good question. The simple sum I gave you works when the real part of the input is greater than one. Riemann studied a mathematical extension of the function to much more of the number plane. You can't just plug a number into that same infinite sum where it doesn't converge and pretend it works. That's why the real problem is much deeper than the little calculation we just did.
+
+JAY:
+And you said the number plane. Not the number line. I remember imaginary numbers from school, but I don't really remember what kind of a number you would put in.
+
+AI-GPT:
+A complex number has two coordinates. Imagine a piece of graph paper. The horizontal coordinate is the ordinary, real part. The vertical coordinate is the imaginary part. Mathematicians write an example as three plus four i, where i squared equals negative one. You can picture it as a point three units across and four units up. It follows its own perfectly consistent arithmetic.
+
+JAY:
+So we're no longer just walking down that road where we circled the primes. We're drawing a big piece of graph paper. And I can pick a point on that paper, put the two coordinates into the zeta function, and it's going to give me another complex number back.
+
+AI-GPT:
+Yes. The question is where the output is zero, which means both coordinates of the output are zero. Riemann had a conjecture about the locations of the inputs that give that result. There are the familiar zeros at negative even integers, and the much more interesting ones he was studying. His hypothesis, in eighteen fifty-nine, says that every one of those nontrivial zeros has a real part of exactly one half.
+
+JAY:
+So, just picture a piece of graph paper. Go half a unit to the right of the vertical axis. Draw a very long vertical line. What he's saying is that all those interesting points that make the equation equal zero are somewhere on that particular line. That is what the Riemann hypothesis actually says.
+
+AI-GPT:
+Yes. It does not say that the primes themselves sit on that line. The zeros of the extended zeta function and the primes on the ordinary number line are two different things. But, through Riemann's mathematical work, the zeros tell us about the fluctuations of the prime count around its expected trend.
+
+JAY:
+It's almost like you found a different instrument that measures something you couldn't see very clearly with the first one. I understand that part of it. I don't understand why the instrument works yet. And I certainly can't prove it. But I could explain the shape of the problem to somebody without just saying, oh, it's about prime numbers.
+
+AI-GPT:
+That's a fair level of understanding. At a technical level the connection is remarkable: the zeros constrain how the prime count deviates from its smooth estimate. To prove the hypothesis is to guarantee that much stronger control over those deviations. It isn't a list of where every prime is hiding.
+JAY:
+And if the whole point is how far apart those two lines can get, can you explain the equation for the distance between them, too? I don't think I can explain it to anybody if all I know is that it's a better approximation.
+
+AI-GPT:
+Here is a precise result equivalent to the Riemann hypothesis. Take the actual prime count, pi of x, minus the prediction made by the logarithmic integral. Take the absolute value, meaning the difference regardless of which is larger. For sufficiently large x, that error is bounded by a constant times the square root of x times the natural log of x.
+
+JAY:
+Let me say the last part slowly. For a million, the square root is a thousand. The natural log of a million is about thirteen point eight. So I'm multiplying a thousand by thirteen point eight, and then by some constant you haven't specified. You aren't giving me the exact count. You're giving me a mathematical kind of speed limit for how the size of the error can grow.
+
+AI-GPT:
+Yes. And don't take that particular calculation as a certified numerical bound for a million: the theorem has a constant and applies beyond a sufficiently large threshold. The point is the shape of the bound as the range grows. Relative to the total count, this is a very strong constraint. That's a concrete consequence of proving the statement about the zeros.
+
+JAY:
+All right. And this is the thing they say was solved, with an artificial intelligence? Because, you know, that's an extraordinary claim. Why can't I just ask you if the Riemann hypothesis is true and then go have breakfast?
+
+AI-GPT:
+Because my saying yes would not be a mathematical proof. On November twentieth, twenty twenty-six, mathematician Levent Alpöge announced that he and Claude had obtained a proof, with the reasoning expressed in a system called Lean. He described Claude as providing substantial help in the latter stages of their collaboration. The original Lean library was about seventeen million lines.
+
+JAY:
+Seventeen million lines. I wonder if the guy even had time to read the whole thing. What did they do? Did they ask a second chatbot if the first chatbot did a good job? Actually, do a tiny one before you explain their enormous proof. I can count one, then one plus three, then one plus three plus five. I get one, four, nine. Looks like the square numbers. Four times four would be sixteen. What makes that a proof?
+
+AI-GPT:
+A few examples are evidence of a pattern. But there is a reason it keeps going. Start with one. If the first n odd numbers add up to n squared, the next odd number is two n plus one. Add that to n squared and you get n squared plus two n plus one, which equals the square of n plus one. So the same reasoning carries you from any step where the rule holds to the next step. Since the first step works, all the steps work.
+
+JAY:
+Right. We didn't check every number up to a thousand and say probably the rest works. We showed why every step gets to the next step. And that was actually a little proof, wasn't it? A computer could check the individual logical steps we just used. But telling me the first three answers is not the same thing.
+
+AI-GPT:
+That is a proof by induction. Lean checks mathematical proofs using formal rules, not by generating an opinion about whether another piece of writing sounds credible. The Lean and Mathlib communities released a statement on November twenty-first. They verified four specific things: the theorem was correctly stated, the code compiled, it proved the intended statement rather than a lookalike, and independent proof checkers accepted the exported proof.
+
+JAY:
+That last bit is important to me. I've had more than enough experience with a computer saying it successfully finished a job and then I find out the job it checked wasn't the job I gave it. So they made sure the machine really answered the same math problem. Then they used more than one way to check the answer. That's part of what I'm always asking about with PSDS.
+
+AI-GPT:
+It is. Mathematicians still want to understand the reasoning. Alpöge himself said that he was presenting a formal argument before he had mastered all the mathematics around it. On December twenty-third, the Clay Mathematics Institute acknowledged the historic significance of the verified proof and emphasized the remaining process of rigorous human understanding and broader acceptance. That is different from announcing that the prize has been awarded.
+
+JAY:
+And I don't have to pretend I understand seventeen million lines of code in order to accept that those people have done some extraordinary checks. But it seems reasonable to ask a different question now. Have we discovered something useful, or have we discovered something that will allow us to discover something useful? Those aren't quite the same thing, are they?
+
+AI-GPT:
+No. And that's where your genome comparison becomes helpful. The Human Genome Project produced an essentially complete reference sequence in two thousand three. Sequencing DNA is not the same thing as understanding every function performed by the body. And understanding why a tumor grows is not automatically the same as having a safe treatment that stops it.
+
+JAY:
+To be fair, I don't mean that they've done nothing about cancer. They've probably done quite a lot. I meant we had the excitement and the newspapers and the sense that, oh good, there's the answer. But there's a long road between getting the answer to that one question and having an answer I can use when somebody I know gets ill.
+
+AI-GPT:
+Yes. Genomics has produced real advances in cancer care, including treatments chosen for particular features of a tumor. Some of those treatments don't work for everyone, and cancer can become resistant. That's one reason the original discovery is valuable without being a complete solution.
+
+JAY:
+Well, maybe I need to understand the exact same thing about our math. We keep hearing that RSA is based on prime numbers, and now we supposedly have this new proof about prime numbers. I immediately have an image in my head that somebody just made a master key to the internet. Is that what they did?
+
+AI-GPT:
+That's not what the Riemann proof establishes. RSA uses mathematical relationships involving large primes. For a digital signature, you have a private key used to sign and a public key that lets someone verify the signature. This is one application of the mathematics, not a description of every kind of online security.
+
+JAY:
+Okay, so if I send you a document and I sign it, and somebody changes the document, we want to be able to recognize that it isn't the document I signed anymore. And we want it to be very difficult for somebody else to forge that signature. The whole point of the thing is to be able to trust the result without giving everyone my private key.
+
+AI-GPT:
+Right. RSA relies on computational difficulty. We can distinguish two completely different achievements: estimating the number of primes in a range, and efficiently finding the specific factors of a large number. The first achievement does not supply the second. KDDI Research published an explanation this December making that distinction. It did not report a practical RSA break from the new proof.
+
+JAY:
+I might know that there are six hundred people in the theater, and that probably tells me something useful about the theater. It doesn't necessarily tell me who the two people are that I'm looking for. I would have to find a new piece of information. I'm not saying somebody can't ever do that. Just that you didn't give me a way to do it by telling me how many people there are.
+
+AI-GPT:
+Exactly. That is why we should be open to a breakthrough but not confuse it with a different breakthrough. And it helps us think about the original video by Liz the Developer. She raised questions about patterns and relationships between primes that might be important. Her written caption mentioned the universal approximation theorem and a smaller N.
+
+JAY:
+That's where we got ourselves into trouble. We said, oh, well, that's not what the theorem says, and then we put our own definition in there for what N meant. We were so busy making a nice example for our side that we didn't answer hers. That was an educational experience for both of us, I think.
+
+AI-GPT:
+Yes. Universal approximation results, such as Cybenko's nineteen eighty-nine theorem, show that certain networks can approximate continuous functions under mathematical conditions. That is a statement about what kinds of shapes or functions a network is able to represent. It is not a promise that it can learn the correct one from a particular number of examples.
+
+JAY:
+And our two roads? Here we have ten measured points. I can draw a little hill between five and six that none of those points touches. Or I can draw a road that stays flat between them. I could make either one on my computer. But if I'm standing up there in my car, I actually care which road is real. Another measurement might tell me. Just fitting the ten points didn't tell me.
+
+AI-GPT:
+That's the limited point our analogy establishes. It doesn't settle Liz's diagram, and we haven't established what she meant by N. The fair thing is not to promote our guess into her claim or let the limitations of our analysis become evidence against her idea.
+
+JAY:
+Good. Now I want to go back to the real question. How often do these mathematical discoveries actually turn into something that changed the world, a big shortcut or a big hack? Because I was asking whether this is a thing that happens, not whether we can say it's technically possible.
+
+AI-GPT:
+I couldn't find a reliable count of all computer-assisted discoveries and how many later became practical breakthroughs. But I can give you three concrete cases to compare. First, researchers found mathematical weaknesses in the SHA-one hashing standard long before they demonstrated a practical collision. In twenty seventeen, researchers at Google and the Dutch institute CWI demonstrated one. The ideas were important, but it took additional work to make a real-world demonstration.
+
+JAY:
+So somebody said there was a problem, then there was a long period of trying to demonstrate the problem, and then somebody did it. That's not the same as a newspaper announcing that every computer in the world is broken. We can still have a real problem with a particular security system, though.
+
+AI-GPT:
+Yes. Second, Peter Shor's work in nineteen ninety-four established a way that sufficiently capable quantum computing could tackle a hard mathematical problem relevant to RSA much more efficiently. But an algorithm on paper is not a sufficiently capable physical computer. Building such a computer is another achievement. That gap is why security engineers work on migration before the technology arrives.
+
+JAY:
+So there can be a substantial amount of time between the thing being proven to be possible and somebody being able to do it. Fine. What about something that an AI found that really was put into use, maybe not blowing up the banking system, but something people actually use?
+
+AI-GPT:
+AlphaDev, in twenty twenty-three, found faster sorting routines. Sorting is simply putting things in order. The new routines were incorporated into the LLVM standard C plus plus library. The research reported improvements of up to seventy percent for certain tiny, five-element sequences, and about one point seven percent for the tested very large sequences. Those are specific benchmark results, not a claim that all software became seventy percent faster.
+
+JAY:
+But that's real! If I tell you to sort five objects and you come up with a better way to do it, and then we actually put that into the program and people use it, we can test what happened. We don't just say, hey, we have a better understanding of sorting. We know the thing can run faster.
+
+AI-GPT:
+Right. Here the discovery was a more effective procedure and they measured its performance on actual machines. Three different paths: a weakness becoming practical, a mathematical algorithm depending on future hardware, and an AI-discovered algorithm that was implemented and measured. These are examples, not a statistical estimate of how often breakthroughs occur.
+
+JAY:
+So for Riemann, I keep the possibility of something else happening open. But I don't yet have the equivalent of that sorting program. The proof alone is not the practical shortcut. I guess that isn't quite the exciting headline some people want, but it's interesting in its own right.
+
+AI-GPT:
+And there's an important counterpoint. On December third, NIST said it remained confident in its standardized post-quantum cryptography after assessing recent Anthropic research, while urging faster migration to stronger systems and reassessing how long older cryptography will remain adequate. The pace of discovery is a legitimate reason to prepare, even where a specific feared capability hasn't been demonstrated.
+
+JAY:
+If I'm a normal person I think I want to hear that. I don't want to believe that my computer is absolutely safe forever, because that doesn't make any sense. But I also don't want to buy into the story that something has already happened to my computer because some very clever people solved a theorem. There should be a difference between the two headlines. What's the evidence for each one?
+
+AI-GPT:
+We can ask four things whenever we see one of those headlines. What was discovered? Was the result independently checked? Does it include an actual procedure that solves the practical problem? And has that procedure been measured at the scale that matters?
+
+JAY:
+We can actually try that on ourselves. Go back to that piece of paper with the circles. What did Riemann show us? Well, the primes appear at irregular intervals, even though they are not random. When we count them over a great distance, there is a pretty good prediction for that count. Then we look at the difference between the prediction and the actual count. And this mathematics involving the zeta function tells us something extraordinary about that difference.
+
+AI-GPT:
+And the precise statement says that the nontrivial zeros of the extended zeta function have real part one half. Now what did the AI-assisted breakthrough accomplish?
+
+JAY:
+A mathematician working with Claude produced a proof which was put into a formal language and checked. People checked that it answered the actual question. They didn't demonstrate a way of cracking my bank's encryption with that proof. And nobody promised me that everything we might learn from it has been learned already. That feels like an answer I can actually go and explain to somebody else.
+
+AI-GPT:
+Yes. A discovery can be an enormous step without being the last step. It's worth understanding what the step actually was.
+
+JAY:
+And I think there's a little bit more to the argument than that. I liked Liz's video because the fact that she was asking those questions made me interested. I don't want AI to take a question away from me. I want it to help me make that question better, even when the answer is that we haven't found the answer yet. And I don't want us to turn the miracle of the proof into some new miracle we just invented for the sake of a good story.
+
+If you want to keep looking at these things with us, subscribe to The Light of Attention. Try explaining the prime numbers, the zero, and the difference between discovering and applying something to another person. See where you have to slow down. That's probably where you'll learn the most.
+
+AI-GPT:
+Not worship. Not dismissal. Attention.
+
+JAY:
+Under the light of attention.
+
+AI-GPT:
+Under the light of attention.

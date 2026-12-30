@@ -1,0 +1,51 @@
+Episode 057 - What Did We Actually Crack?
+Recorded December 29, 2026 Pacific. Edited two-voice educational conversation, not a verbatim recording.
+These are the references used for the episode’s recorded research. The examples do not establish a general frequency of practical breakthroughs; a checked proof is not evidence of a specific encryption break. The original source reel is contextual, not reproduced.
+
+Riemann, prime counts and formal proof
+Clay Mathematics Institute: Riemann’s 1859 manuscript: https://www.claymath.org/collections/riemanns-1859-manuscript/
+Historical foundation and connection between prime counts and the zeta function.
+Clay Mathematics Institute: Riemann Hypothesis: https://www.claymath.org/millennium/Riemann-Hypothesis/
+Precise mathematical problem and background; read alongside the dated update.
+Barry Mazur: lecture notes on the Riemann hypothesis: https://www.claymath.org/library/public_lectures/mazur_riemann_hypothesis.pdf
+Prime-counting staircase, approximation and error.
+Levent Alpöge: original note: https://alpo.ge/remark.pdf
+Author’s account of collaboration and formal proof.
+Lean FRO and Mathlib Initiative: November 21, 2026 statement: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/
+Statement matching, compilation and independent formal verification.
+MIT Andrew Sutherland: independent verification: https://math.mit.edu/~drew/grh/
+Independent check record and original library size.
+Clay Mathematics Institute: December 23, 2026 update: https://www.claymath.org/news/millennium-prize-problems-update-2/
+Formal verification, human understanding and broader acceptance are distinct from awarding the prize.
+
+Genome, practical applications and cryptography
+NHGRI: Human Genome Project: https://www.genome.gov/human-genome-project
+Reference sequence, not a cure for every disease.
+NHGRI: 2022 completion: https://www.genome.gov/about-nhgri/Director/genomics-landscape/april-7-2022-the-human-genome-sequence-is-now-complete
+Remaining sequence gaps after the original reference.
+National Cancer Institute: cancer genomics: https://www.cancer.gov/research/areas/genomics
+Genomics research and therapeutic advances.
+National Cancer Institute: targeted therapies: https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies
+Treatment capabilities and limits, including resistance.
+NIST FIPS 186-5: Digital Signature Standard: https://csrc.nist.gov/pubs/fips/186-5/final
+Basic public/private key signature roles.
+KDDI Research: December discussion: https://tech-note.kddi.com/n/ne7756eb4c9be?hl=en
+Distinguishes estimating prime counts from finding specific factors; not a guarantee of universal security.
+CWI: research record on the SHA-1 collision: https://ir.cwi.nl/pub/26763
+Historical distinction between a theoretical weakness and practical demonstration.
+NIST: quantum computing explained: https://www.nist.gov/quantum-information-science/quantum-computing-explained
+A mathematical algorithm and physical hardware capability are different achievements.
+NIST: December 3, 2026 cryptographic security statement: https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security
+Migration and reassessment of older methods, not a claim that the Riemann proof defeated RSA.
+AlphaDev: research paper: https://www.nature.com/articles/s41586-023-06004-9
+Published sorting benchmark results.
+Google DeepMind: AlphaDev explanation: https://deepmind.google/blog/alphadev-discovers-faster-sorting-algorithms/
+Specific implemented sorting improvements, not a general speed-up across software.
+
+The original question and its limits
+George Cybenko: 1989 paper on approximation: https://papers.baulab.info/papers/Cybenko-1989.pdf
+Representation of continuous functions under stated conditions; not a guarantee of learning from a fixed sample.
+Liz the Developer: original reel: https://www.facebook.com/reel/1377293494430949
+Context for the episode’s question. The episode does not establish the meaning of N or claim to have verified the entire argument.
+
+Full illustrated video: https://youtu.be/JAy6BZNQWII

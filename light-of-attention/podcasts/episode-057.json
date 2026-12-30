@@ -1,0 +1,33 @@
+{
+  "episode": 57,
+  "title": "What Did We Actually Crack?",
+  "published_date": "2026-12-29",
+  "recorded_date": "2026-12-29",
+  "summary": "Jay and AI-GPT work through prime numbers, the Riemann hypothesis and mathematical proofs in plain language, then ask what an AI-assisted mathematical discovery does and does not establish about real-world encryption and practical breakthroughs.",
+  "duration_seconds": 1937.38,
+  "duration_display": "32:17.4",
+  "audio_file": "episode-057.mp3",
+  "audio_bytes": 15171240,
+  "audio_sha256": "a7fa7e129054de1d8a14cf72b4f2742918510610ae5ec2dd730721f27b8b96d1",
+  "transcript_file": "episode-057.txt",
+  "transcript_sha256": "0877e1bc671a7218babb33ca2cf065be622d00eb1e012620758bf0df0ba22226",
+  "transcript_revision": 1,
+  "revision_note": "Exact approved original audio and renderer-parsed transcript; V5 illustrated video with unchanged dialogue and music.",
+  "source_bibliography": "episode-057-sources.txt",
+  "page": "episode-057.html",
+  "video_url": "https://youtu.be/JAy6BZNQWII",
+  "video_revision": 5,
+  "video_source_sha256": "7b708ff6c40fcf12d3b300ad3493a68d1ec20696b025c1c1282e4ae177089cf4",
+  "speakers": {
+    "JAY": {
+      "voice": "am_eric",
+      "effect": "Natural",
+      "speed": 0.92
+    },
+    "AI-GPT": {
+      "voice": "af_bella",
+      "effect": "Harmony",
+      "speed": 0.96
+    }
+  }
+}
