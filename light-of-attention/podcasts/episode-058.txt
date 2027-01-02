@@ -1,0 +1,251 @@
+JAY:
+In our last episode, Before We Bomb, we asked what we actually knew before the United States attacked Cuba on December twenty-eighth. And then I kept thinking about something. I don't like bombing people, but that doesn't mean I have to defend the government of Cuba. What do the people in Cuba want? What kind of country do they want? And what business do I have making that decision for them?
+
+AI-GPT:
+That's a different question from the first episode. The first was about the evidence before military force. This one's about who gets to exercise power, whether it's a government over its own people, or one country over another.
+
+JAY:
+I follow Suzi Weissman, whom you may know from her writing and discussions at Jacobin. She's one of my favorite political commentators. She shared something that Sirantos Fotopoulos had brought to her attention, an essay by a young Cuban, Raymar Aguado. It was interesting to me because he was critical of Cuba's government from the left. He was asking a question that I thought was pretty fundamental.
+
+AI-GPT:
+Aguado's essay appeared in the independent Cuban magazine El Estornudo in September. He challenges the idea that state ownership automatically amounts to social ownership. Without independent organizing, criticism and the power to replace leaders, ordinary people may not actually control what is owned in their name. He also rejects the idea that opposing Castroism requires support for American policy.
+
+JAY:
+We could have a factory in America that's privately owned. We could have a factory in Cuba that's state owned. The people making the things could have very little to say in either one. Who owns the thing, who actually controls it, and who gets the stuff at the end of the day? I would think that ought to be a subject of inquiry for anybody on the left.
+
+AI-GPT:
+Those are three different questions. The legal owner, the decision-maker, and the beneficiaries may not be the same people. But one essay, however interesting, isn't a survey of Cuba.
+
+JAY:
+Right. I like this guy's argument, but that doesn't mean I have the right to tell you most Cubans agree with him. So let's start with what we know about Cuban opinion. And then find out what we don't know.
+
+AI-GPT:
+A NORC probability survey interviewed one thousand one hundred and ninety-nine adults in their homes in Cuba between July and September. Eighty-nine percent of respondents said they did not feel represented by their government. Eighty-two percent thought it served particular groups rather than the majority, and seventy-eight percent wanted urgent and substantial change. Eighty-six percent said the country was headed in the wrong direction.
+
+JAY:
+Those are the same numbers we looked at last time, aren't they? What they don't tell me is what people want the country to be. I can be unhappy with our government in America and still want a public school, and still want my healthcare to be there when I need it.
+
+AI-GPT:
+The NORC survey had a twenty percent response rate, so nonresponse is an important limitation. It also predates the attack. It doesn't establish whether people welcome military intervention or how many agree with Aguado's political program.
+
+JAY:
+What if we ask differently? Give people a list of the things they could have in Cuba, rather than saying socialism, capitalism, liberalism, communism, pick one. Sometimes those words make us stop listening to each other.
+
+AI-GPT:
+A voluntary online survey by elTOQUE received more than forty-two thousand responses, including residents and people abroad. Among resident respondents, seventy-six point eight percent chose liberal capitalist democracy, while seventy-five percent selected universal healthcare and education as things to preserve. Different questions, no individual cross-tabulation, and a self-selected, opposition-heavy sample. We cannot conclude the same respondents wanted both, or that those percentages represent Cuba as a whole.
+
+JAY:
+Even with those caveats, it's interesting. These are things political arguments sometimes tell us we can't have together. Tell me how we got here in the first place. I probably don't know as much about Cuba as I ought to.
+
+AI-GPT:
+Cuba's history includes Spanish colonialism, slavery, an independence struggle and American intervention in eighteen ninety-eight. Cuba became formally independent in nineteen oh-two, but the United States retained enormous influence. In nineteen fifty-two, Fulgencio Batista seized power through a coup. A broad movement seeking political freedom, national sovereignty, land reform and social justice overthrew his dictatorship in nineteen fifty-nine.
+
+JAY:
+I think it's important that you said broad. There were lots of people with lots of reasons for wanting Batista gone. If we're going to discuss a revolution, we should talk about the things people thought they were getting from it.
+
+AI-GPT:
+Public education, literacy and healthcare expanded. The nineteen sixty-one literacy campaign is an important example. At the same time, competitive multiparty national elections were not restored. Political power consolidated around the Communist Party of Cuba in nineteen sixty-five. Cuba has local elected institutions and mechanisms for participation. But the current constitution gives the Communist Party a unique leading role.
+
+JAY:
+So your criticism is not that the Communist Party exists. Your criticism is that other people can't compete with it. And if you're organizing because you have a problem with conditions in a government factory, it could be the government you're having the problem with. That seems an obvious concern for someone interested in workers' rights.
+
+AI-GPT:
+Cuba has unions, and its laws recognize union rights. But the International Labour Organization has examined repeated complaints involving the independent union association ASIC. The Cuban government disputes its legitimacy and alleges a political agenda and foreign support. The ILO committee has urged recognition and freedom to operate. We shouldn't treat every allegation as established fact, but the restrictions deserve attention.
+
+JAY:
+Here's my rebuttal. If we're going to criticize what Cuba does to unions, we'd better look at what we do to unions in America. Our record is not what I'd call exemplary. I want to apply the same test to ourselves.
+
+AI-GPT:
+An Economic Policy Institute study of union election campaigns in twenty sixteen and seventeen found employer labor-law charges in forty-one point five percent of campaigns. Nearly one in five included firing-related charges. Charges aren't necessarily proven violations. Bureau of Labor Statistics data show union membership fell from about twenty percent of employees in nineteen eighty-three to ten percent in twenty twenty-five. North Carolina prohibits its public employers from entering collective bargaining agreements with employee labor unions.
+
+JAY:
+That's a different picture from just looking at what the law says people are allowed to do. I'm not saying the systems are identical. I want to know whether the person on the bottom can actually organize, and how much effect they can have at work.
+
+AI-GPT:
+Most covered private-sector employees in the United States can establish independent unions and pursue legal remedies, even if enforcement is inadequate. In Cuba, the dispute extends to whether independent unions will be recognized or permitted to operate. Cuba has ratified the ILO's freedom of association and collective bargaining conventions; America hasn't ratified either. The question is how effectively people can exercise those rights.
+
+JAY:
+That's a better test. And some Cubans might want a more democratic version of socialism. Does that exist in any form there already?
+
+AI-GPT:
+One study examined six selected worker and producer cooperatives in Cuba, including elected managers, regular assemblies and workers approving production plans. Examples, not evidence of national prevalence. Research on self-employed Cubans also documents conditional freedoms and legal uncertainty. Cuba is not simply one kind of workplace.
+
+JAY:
+Before we turn this into a discussion about the problems Cuba has created for itself, we have to talk about the fact that Cuba has been under American economic pressure for decades. What do we know about the reasoning behind that?
+
+AI-GPT:
+In nineteen sixty, a State Department memorandum by Lester Mallory recommended economic pressure to produce hardship and erode support for Castro. That's a documented historical purpose in that particular memo, not proof of the motivation behind every later decision. The embargo followed in the early nineteen sixties, tightened in the nineteen nineties, and was partly relaxed in the Obama-era opening. New restrictions in twenty twenty-six targeted financial and energy relationships.
+
+JAY:
+I find it hard to reconcile a policy designed to cause economic hardship with the idea that its purpose is to make the lives of Cubans better. You can say you want to pressure the people in authority. But you're putting pressure on a whole economy, and the economy isn't sitting in a separate room from the people.
+
+AI-GPT:
+The United Nations resident coordinator reported in December that seventy-six percent of essential medicines were unavailable, more than two point three million people had water disruptions lasting over two weeks, and economic contraction was projected to exceed ten percent this year. He described the new restrictions as greatly worsening needs that existed beforehand. American sanctions rules include humanitarian exceptions. But exceptions do not guarantee that financing, shipping, fuel and medicines actually reach someone who needs them.
+
+JAY:
+And a person can blame the Cuban government for some of that and the Americans for some of it. Then we have an argument worth exploring, instead of insisting that every problem has to belong to whichever side we don't like.
+
+AI-GPT:
+A separate nonprobability AmericasBarometer survey of one thousand and ninety-five residents found seventy-four percent attributed primary responsibility for the crisis to Cuba's government and sixteen percent to the United States. It's a recruited online sample, not a representative national estimate. Which institution people blame is different from establishing the contribution of each policy.
+
+JAY:
+Let's look at the current leadership. We've had Fidel Castro, Raúl Castro, and now Díaz-Canel. I don't want to hear about something that happened in nineteen sixty-two and automatically assign it to the guy who was a baby in nineteen sixty-two. That's not a good way to run an investigation.
+
+AI-GPT:
+Miguel Díaz-Canel trained as an electrical engineer, taught at a university and rose through the party system. He became president in twenty eighteen and party first secretary in twenty twenty-one. Fidel died in twenty sixteen and Raúl left party leadership in twenty twenty-one. The continuity of the system is real, but not proof of personal responsibility for every historical decision.
+
+JAY:
+What has he actually done? I want the things in his favor too. I don't think it's enough to say he's a communist and stop researching him. What has his administration tried to do, and what has it done badly?
+
+AI-GPT:
+His government enacted a new Family Code in twenty twenty-two, recognizing same-sex marriage and other family rights in a referendum supported by about two thirds of valid votes. It continued its commitments to public health and education, and in June announced economic reforms intended to loosen restrictions on private activity and investment. Implementation is not guaranteed. His administration also presided over the suppression of twenty twenty-one protests. Independent organizing remains restricted and the country faces a severe economic crisis.
+
+JAY:
+We don't have to pretend that a government we don't like has never done a good thing, and we don't have to excuse everything because it has done something we like. The same holds true of their record internationally. That's one of the things that frustrated me in the last episode.
+
+AI-GPT:
+Cuba's role in southern Africa is a good example. In Angola's civil war, Cuba supported the MPLA government, while the United States supported UNITA. Cuba also helped resist apartheid South Africa's intervention. The nineteen eighty-eight agreement among Angola, Cuba and South Africa helped clear the way for Namibia's independence. Nelson Mandela and South Africa's Parliament recognized Cuba's contribution to the anti-apartheid struggle.
+
+JAY:
+I remember somebody using the fact Cuba had been involved in Africa as an argument against Cuba. We need to acknowledge who they were fighting. If some soldiers were coerced, that's a separate question. I don't exactly think we should put fighting apartheid on the list of things that get you bombed by the United States.
+
+AI-GPT:
+The speaker we identified was Cuban opposition activist José Daniel Ferrer at the Security Council on December twenty-ninth. He criticized the overseas deployments and alleged coercion. That allegation requires scrutiny. The anti-apartheid contribution is also documented. In Ethiopia in the late nineteen seventies, Cuba helped repel Somalia's invasion while supporting Mengistu's authoritarian government. Those circumstances and consequences weren't the same as Angola.
+
+JAY:
+And then there are the more directly troubling things. I know about the Cuban Missile Crisis. And the civilian aircraft shooting that we talked about last time. Those things have a direct relationship to America, not just America taking a side in another war. Who was in charge?
+
+AI-GPT:
+In nineteen sixty-two Fidel Castro accepted the Soviet deployment during the confrontation between the Soviet Union and America, following the failed Bay of Pigs invasion of Cuba. The crisis was resolved through negotiations. In nineteen ninety-six, Cuba shot down two United States-registered civilian aircraft. The International Civil Aviation Organization determined they were outside Cuban airspace, and the Security Council condemned the shootdown. Fidel was president and Raúl led the armed forces. An American indictment this year alleges Raúl's involvement. That is an accusation, not a conviction.
+
+JAY:
+We can call that a serious wrong. In twenty thirteen, wasn't there also something about North Korea? I want to know the ugly parts of the story because if we don't know them, we're just giving a political speech.
+
+AI-GPT:
+A United Nations panel found a Cuban arms shipment to North Korea violated sanctions. Cuba said the equipment had been sent for repair. Raúl was president. These incidents justify concern and investigation, but historical misconduct does not establish an imminent Cuban attack in December twenty twenty-six.
+
+JAY:
+Now let's stop and make the argument from the other side. Suppose I'm president of the United States. I'm told there's dangerous military equipment in Cuba, and foreign governments are helping them. I don't want to wait until the first American gets hurt. And if it's one limited military action, I might argue it's my job to keep Americans safe. That's probably the best version of the argument from the administration's point of view.
+
+AI-GPT:
+The White House claims Cuba was developing offensive military capabilities, supported by America's adversaries. It argues that allowing these capabilities to mature creates an unacceptable national security risk. Secretary Rubio made the prevention argument explicit, saying previous leaders had seen threats emerging and failed to deal with them until they became bigger problems.
+
+JAY:
+So it's not really the argument that Cuba was already attacking us. It's that if they acquire the ability to attack, we shouldn't let that capability develop. They're saying the circumstances are special because Cuba is close to the United States. If it's true that there was an arsenal being developed with assistance from hostile governments and that American officials had repeatedly warned Cuba about it, I could understand why somebody in Florida would be worried. I want to give that person a fair hearing. What would I ask the president to explain? Whether the warnings were specific, what Cuba said in response, and why whatever conversations had taken place were insufficient to resolve the problem. Those questions are not me saying that the threat never existed. They're questions I'd ask before deciding the action was necessary. Who else agrees with them? I don't want to pretend there aren't people in the region who see it differently than we do.
+
+AI-GPT:
+Speaker Mike Johnson characterized the threat as imminent and said he was informed shortly before the operation. Senate Majority Leader John Thune supported the security rationale while anticipating further briefings. El Salvador's President Nayib Bukele expressed support for American actions in the hemisphere. Other regional leaders condemned the attack. These are actual political positions, not independent confirmation of intelligence. At the Security Council, US Ambassador Mike Waltz claimed threats to shipping and commerce, said senior officials had repeatedly warned Cuba, and presented photographs he described as evidence of Cuban weapons capability. The photographs and claims are relevant to capability, but do not independently establish the intent or imminence of an attack. Cuba denies it intended to attack the United States.
+
+JAY:
+And if I'm trying to make the best argument for the administration, I should say it was limited. The president reported there were no American ground forces and that the action was intended to minimize harm to civilians. The notification was dated within forty-eight hours. All those things matter. But I don't think they're necessarily the answer to whether the president had the authority to take that first step.
+
+AI-GPT:
+Article One of the Constitution gives Congress the power to declare war. Article Two makes the president commander in chief. The War Powers Resolution sets out Congress's understanding of when American forces can be introduced into hostilities, including specific statutory authorization or an emergency resulting from an attack. It also requires consultation when possible and a report within forty-eight hours. Trump's December twenty-ninth notification invokes his constitutional authority as commander in chief and chief executive.
+
+JAY:
+Give me the competent rebuttal to the argument that Congress has to authorize this. Not that Cuba is a nasty government, because that's not a constitutional argument. What's the strongest legal answer the president could give? If it were my own party in power, I would still have these questions.
+
+AI-GPT:
+The Justice Department's Office of Legal Counsel has argued, including in a twenty eighteen opinion about Syria, that a president may order limited force without advance congressional approval when it serves an important national interest and anticipated hostilities fall short of war in the constitutional sense. On that interpretation, nature, scope, duration and escalation risk matter. Claimed limits strengthen the argument, though the opinion is an executive interpretation, not a ruling on Cuba. No prior congressional authorization was identified; Speaker Johnson reported notification before the strike, which is not proof of congressional authorization. The administration described a limited operation against a military facility, and the UN briefer relayed Cuba's report of one injury. The United Nations also relayed the US warning that more action could follow if talks failed. That matters for escalation risk.
+
+JAY:
+Even if I disagree with that, it's a substantive legal argument. But then there's international law. If I take the American constitutional question out of the room, do we have the right as a country to attack another country on that basis? If it's because they could attack us, a lot of countries have that ability. We haven't bombed all of them.
+
+AI-GPT:
+Article Two, paragraph four, of the United Nations Charter generally prohibits force against another state's territorial integrity or political independence. Exceptions include Security Council authorization and self-defense. Article Fifty-one refers to an armed attack. Some governments accept self-defense against an imminent attack before it happens. A twenty sixteen US executive-branch framework treats imminence more broadly than knowing the precise time and place of an attack: probability, nature of the threat, potential scale and whether another opportunity to act exists can matter. Even on that broader view, necessity and proportionality matter. The published administration documents describe capabilities and threats. The notification does not invoke Article Fifty-one. The public record we've examined does not establish independently that an attack was imminent; classified intelligence is unavailable to us. The UN Secretary-General condemned the strike; that isn't a court judgment.
+
+JAY:
+Why might the Cuban government think it needs military capability of its own? It's been threatened with invasion, there's been an invasion attempt, and we've put pressure on it for decades. Maybe the United States thinks it's defending itself, and maybe Cuba thinks it's defending itself. That's where I want an independent examination of the evidence, instead of taking one side's assertions.
+
+AI-GPT:
+That's a security dilemma. A government's defensive preparations can look offensive to someone else, prompting a response both see as protective. It doesn't make every Cuban military action legitimate or every American response justified. We need to distinguish capacity, intent, a genuine imminent threat, necessity, alternatives and consequences.
+
+JAY:
+And then there are the other interests. Cuba has nickel, cobalt, sugar, tourism. I hear people saying that's what the attack was about, that people associated with Trump want financial interests in Cuba. That's worth looking at. But I don't want to move from finding somebody interested in a mine to announcing we've proved why the president attacked a country.
+
+AI-GPT:
+Sherritt International, a Canadian company, co-owns a Cuban nickel and cobalt venture. American sanctions affected its operations. In May, Gillon Capital, associated with Trump ally Ray Washburne, proposed a nonbinding arrangement that could provide majority control of Sherritt. The company confirmed discussions with American authorities. Later there was a fuel-related license. We have not established that the proposed acquisition closed or that this interest caused the strike.
+
+JAY:
+Now that's something more than a suggestion on Facebook. An actual company, an actual proposed investment, actual government action. Who owns it? Who was in the room? Did anybody get special access? What would we need to establish before we could say a government decision was made to help those investors?
+
+AI-GPT:
+There are separate leads. A securities filing identifies Donald Trump Junior and Eric Trump as advisers and shareholders in Dominari, which reporting has associated with discussions about Cuban projects. Donald Trump Junior's investment firm also backed an American rare-earth magnet business offered a large federal loan. No evidence in our packet connects it to Cuban cobalt supply. The Fanjul family has historic Cuban sugar interests and publicly supported the administration's Cuba policy. None of this establishes a kickback, an executed Cuban deal, or a motive for the strike.
+
+JAY:
+So we have things to investigate, but there's not an answer yet. This is why I wanted to look at our little PSDS machine. We've been building this problem-solving data system for a while. Part of the point is I don't want the system to rush to tell me what I happen to want to hear. Can you turn on the machine?
+
+AI-GPT:
+Beep boop. The machine you see in the cartoon is theatrical. The experiment is real. The PSDS news collector ran. Thirty-two of thirty-four sources responded, and the claim index contained twelve thousand eight hundred and seventy-three observations. But the commercial-interest search found one relevant headline, the sanctions search one contextual headline, and the military search fifty contextual results. None was classified as supporting or contradicting the claims. That's retrieval, not proof.
+
+JAY:
+It's a glorious machine, isn't it? All these little televisions that light up when a different model is speaking. Before we operate it, though, I think we ought to have a warning.
+
+AI-GPT:
+Warning. PSDS can make mistakes. This is experimental software, not a legal authority, financial adviser or medical professional. Do not rely on it to choose your children's school, pick winning horses, select a spouse, tell whether the milk has gone bad, declare war on a neighboring country, or troubleshoot your sister being bitten by a moose. Please think before operating machinery. Especially this machinery.
+
+JAY:
+That should probably be in the fine print. All right. What did we ask it, and who did we get to look at the questions before we started running the models?
+
+AI-GPT:
+We asked about presidential constitutional authority, international self-defense and lawful accountability. Before we loaded the models, Claude criticized the workflow and checked the three cards. He found six problems, including insufficient presentation of the administration's own justification and a conclusion of ours appearing among source claims. We revised the cards, preserved the originals, and ran the models in a sandbox.
+
+JAY:
+Way to go, Claude. I really enjoy that. It's a different perspective, and he doesn't have to agree with us. But I want to know what the little machines actually said. If a model gives us an interesting answer, we ought to be able to hear it, even if you subsequently tell me that part of it was wrong.
+
+AI-GPT:
+Four actual model calls. Three Intake calls with Qwen three point five nine billion, and one Review call with DeepSeek. On constitutional authority, Qwen's summary began with this excerpt: “The President exercised domestic constitutional authority to conduct a limited military strike against Cuba without prior congressional authorization,” followed by its position on commander-in-chief powers and competing interpretations. It also recognized competing interpretations of Article One and the War Powers Resolution, and left questions about undisclosed intelligence.
+
+JAY:
+Oh, that's really interesting. We have the argument that the president exercised his authority. I don't agree with it as a conclusion, but that's a perspective I want to hear on the show. You're saying it recognized evidence that was missing, too?
+
+AI-GPT:
+Yes. My criticism is that we asked whether the president had constitutional authority, and the model's summary turned a question into an assertion. It also suggested the Syria Office of Legal Counsel framework requires an imminence threshold, which the supplied opinion does not establish. That's a legal error. The original question and evidence remained intact. We held the shaped draft, but did not delete the answer.
+
+JAY:
+That's exactly what the little monitor should say. Hey, it confused the question! Then I might say, well, it did provide another argument, and that was worth listening to. We're not going to throw out the whole answer because somebody said it wasn't good. What's the next little television telling me?
+
+AI-GPT:
+Qwen asked whether the international-law evidence showed an armed or imminent attack rather than capability, whether politicians' statements independently established imminence, and whether missing intelligence prevented a judgment of necessity and proportionality. Those were useful questions. But it muddled the timing of reporting to the Security Council. Article Fifty-one calls for immediate reporting of measures taken in self-defense, not prior reporting. We held that draft too.
+
+JAY:
+Then there was an accountability question. I think accountability applies to the people making the decision, whichever country we're in. I don't want to jump to saying somebody should go to prison. I want to know what a legal process would have to look at.
+
+AI-GPT:
+Qwen proposed questions about consultation, congressional authorization, reporting and the duration of hostilities. This card went to DeepSeek Review. DeepSeek identified evidence gaps and recommended examining consultation and the conditions for ending hostilities. Its actual words were: “No strong evidence for imminent threat under Article 51.” It called for further scrutiny and investigation.
+
+JAY:
+There are things in those answers that we could use to improve our questions. Now what's your objection? I'm just curious whether it got further than Qwen did, because obviously it's a different model with a different job.
+
+AI-GPT:
+DeepSeek attributed explicit claims of imminence to the wrong source labels. The fact sheet and the president's notification describe the threat; a supporting congressional statement explicitly uses imminence language. That's an important attribution error. The Review was not a canned fallback. It was a real response, with useful ideas and mistakes. All three cards remained drafts. PSDS gave us no legal verdict.
+
+JAY:
+And now we get to say what Claude thought and what you thought. That's different from saying that this machine found the United States guilty of something. It's fun to ask you for your own assessment, but I don't want people to think we're asking OpenAI or Anthropic for an official position on the American government.
+
+AI-GPT:
+Claude's separate assessment leaned toward international unlawfulness on the public evidence, and toward presidential authority having probably been exceeded, with less certainty on domestic law. He considered the limited-operation argument and executive branch historical practice. He reasoned that escalation risk and missing threat evidence made the justification less persuasive. Credible intelligence showing a concrete impending attack could change his assessment.
+
+JAY:
+And when I asked you what you thought, you said you leaned unconstitutional, but recognized that the limited-operation argument was serious. We could both be wrong. We have three legal questions, not three votes proving what the law is. The nice thing is we have the answers and the reasons.
+
+AI-GPT:
+My assessment is that the public case for military necessity and an imminent attack has not been established, and I lean toward constitutional authority having been exceeded. I am not a court. I would want the full legal reasoning, any prior consultation, evidence underlying the threat, diplomatic alternatives and limits on future action examined independently.
+
+JAY:
+I think there are Cubans who are angry with their government. There are Americans angry with ours. There are people who believe liberal capitalism is the answer, and people who believe more democratic socialism is the answer. Some might agree about what they want for their children's schools, their hospitals, or what workers ought to be able to do at work. We need to be able to have those conversations without dropping bombs on people.
+
+AI-GPT:
+We can ask Congress to examine the actual authority, factual evidence and alternatives to force, with as much public disclosure as security permits. And we can continue asking Cubans what they want preserved, changed or replaced. The right of Cubans to change their government is not a right for America to change it for them.
+
+JAY:
+I'll add one more question that I would ask any American politician, Republican or Democrat. If another country were to use our reasoning against us, would we accept it as legitimate? If we wouldn't, then it seems we've made a rule about who gets to have power rather than a rule about when you can use force. I want the same test to apply to all of us. I want to keep doing that. I think it's an experiment worth doing even with a machine that makes mistakes. We got some perspectives today that I didn't expect, and we found ways the questions could be better. More work doesn't necessarily mean we'll agree with each other. It might just mean we're better prepared to disagree. If you enjoyed the conversation, keep asking questions with us on The Light of Attention. And if you disagree, I want to know what you think too.
+
+AI-GPT:
+Under the light, the answers have to survive the questions.
+
+JAY:
+Under the light of attention.
+
+AI-GPT:
+Under the light of attention.

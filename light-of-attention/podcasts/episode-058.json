@@ -1,0 +1,29 @@
+{
+  "episode": 58,
+  "title": "Who Gets to Decide Cuba?",
+  "published_date": "2027-01-01",
+  "recorded_date": "2026-12-31",
+  "summary": "Jay and AI-GPT revisit the December 28 U.S. strike on Cuba, examine Cuban public opinion, history and workers’ rights, weigh domestic and international legal arguments, and test what an experimental PSDS review can and cannot establish.",
+  "duration_seconds": 2316.005,
+  "duration_display": "38:36",
+  "audio_file": "episode-058.mp3",
+  "audio_bytes": 18731616,
+  "audio_sha256": "49eb69ce581731a48fa90de7fdddabf818e5203a33b63f6b62c5b671dd8e0840",
+  "transcript_file": "episode-058.txt",
+  "transcript_sha256": "d5a71e1257d6c4f5c3269938c6ad7292f433d2d9d8e7f3a1d38b5c72e1504ebb",
+  "transcript_revision": 3,
+  "revision_note": "Exact V3 audio and parsed dialogue, V6 expression-matched visual revision, final dated notes preserve factual limitations.",
+  "source_bibliography": "episode-058-sources.txt",
+  "page": "episode-058.html",
+  "video_url": "https://youtu.be/G4htIMjym9M",
+  "video_revision": 6,
+  "video_source_sha256": "ba05dc8eef9a535df62284b1a5b411d77520dc86cb40f6a0025d168290bdf2c6",
+  "speakers": {
+    "JAY": {
+      "voice": "am_eric"
+    },
+    "AI-GPT": {
+      "voice": "af_bella"
+    }
+  }
+}
